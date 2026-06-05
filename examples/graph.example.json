@@ -1,0 +1,33 @@
+{
+  "thoughts": [
+    {"key": "root", "name": "Acme App Launch", "note": "Q3 launch of the Acme mobile app. Goal: 10k installs in month one. Owner: product. This is an EXAMPLE spec - replace it with your own project."},
+
+    {"key": "team", "name": "Team & Stakeholders", "parent": "root", "note": "Who is involved."},
+    {"key": "work", "name": "Workstreams", "parent": "root", "note": "The main areas of work."},
+    {"key": "risks", "name": "Risks", "parent": "root", "note": "What could go wrong."},
+    {"key": "timeline", "name": "Timeline", "parent": "root", "note": "Key dates."},
+
+    {"key": "pm", "name": "Dana (PM)", "parent": "team", "note": "Product manager; owns scope and launch decision."},
+    {"key": "eng", "name": "Engineering", "parent": "team", "note": "4 engineers; building app + backend."},
+    {"key": "mktg", "name": "Marketing", "parent": "team", "note": "Owns the launch campaign and store listing."},
+
+    {"key": "build", "name": "Build the app", "parent": "work", "note": "iOS + Android client and the supporting API."},
+    {"key": "store", "name": "App store listing", "parent": "work", "note": "Screenshots, copy, review submission."},
+    {"key": "campaign", "name": "Launch campaign", "parent": "work", "note": "Email, social, and paid acquisition for week one."},
+
+    {"key": "review", "name": "App store review delay", "parent": "risks", "note": "Store review can take 1-2 weeks; could slip the date."},
+    {"key": "load", "name": "Launch-day load", "parent": "risks", "note": "Backend may not handle a spike if the campaign overperforms."},
+
+    {"key": "t_beta", "name": "Aug 1 - Beta", "parent": "timeline", "note": "Closed beta opens."},
+    {"key": "t_submit", "name": "Aug 20 - Submit to store", "parent": "timeline", "note": "Final build submitted for review."},
+    {"key": "t_launch", "name": "Sep 5 - Launch", "parent": "timeline", "note": "Public launch + campaign go-live."}
+  ],
+  "jumps": [
+    ["store", "review", "blocked by"],
+    ["t_submit", "review", "exposed to"],
+    ["campaign", "load", "drives"],
+    ["build", "eng", "owned by"],
+    ["campaign", "mktg", "owned by"],
+    ["t_launch", "campaign", "triggers"]
+  ]
+}
